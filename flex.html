@@ -1,105 +1,160 @@
 <html>
     <head>
         <title>
-            flex box
+            Flex
         </title>
         <style>
-.con{
-    display: flex;
-    background-color:red;
-    align-content: center;
-    flex-wrap:wrap;
-    width:350px;
-    width:350px;
-    justify-content: space-around;
-}
-.box{
-    background-color: aqua;
-    border: solid;
-      width: 100px;
-    height: 100px;
-}
-.box1:hover{
-    background-color: aqua;
-    border: solid;
-    width: 100px;
-    height: 100px;
-    transform:scale(2) ;
-}
-.box2:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: scale(0.5);
-}
-.box3:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: scale(1,2);
-}
-.box4:hover{
-     background-color: aqua;
-     border: solid;
-     width: 100px;
-    height: 100px;
-    transform: rotate(25deg);
-}
+            .con
+            {
+                display:flex;
+                background-color:pink;
+                height: 300px;
+                width: 250px;
+                flex-wrap: wrap;
+                
+            }
+            .box1
+            {  background-color: yellow;
+                            border: solid;
+                            height: 50px;
+                            width: 50px;
+                            margin: 10px;
 
-.box5:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: rotateX(25deg)rotate(35deg)rotate(45deg);
-}
-.box6:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: rotate(-45deg);
-}
-.box7:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: skewX(45deg);
-}
+            }
+            .box2
+            {
+           background-color: yellow;
+                       border: solid;
+                       height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box3
+            {
+            background-color: yellow;
+                        border: solid;
+                        height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box4
+            {
+            background-color: yellow;
+                        border: solid;
+                        height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box5
+            {
+            background-color: yellow;
+                        border: solid;
+                        height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box6
+            {
+            background-color: yellow;
+            border: solid;
+            height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box7
+            {
+            background-color: yellow;
+            border: solid;
+            height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box8
+            {
+            background-color: yellow;
+            border: solid;
+            height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+            .box9
+            {
+            background-color: yellow;
+            border: solid;
+            height: 50px;
+                            width: 50px;
+                            margin: 10px;
+            }
+             .box1:hover
+            {
+                transform: rotate(25deg);
+                background-color: red;
+                transition: transform 1s;
+            }
+            .box2:hover
+            {
+                transform: rotate(-25deg);
+                background-color: red;
+                transition: transform 1s;
+            }
+            .box3:hover
+            {
+                transform: rotateX(25deg)rotateY(25deg)rotatez(25deg);
+                background-color: red;
+                transition: transform 1s;                
+            }
+            
+            .box4:hover
+            {
+                transform: scale(1.2);
+                background-color: red;
+                transition: transform 1s;
+            }
+            .box5:hover
+            {
+                transform: scale(1.2);
+                background-color: red;
+                transition: transform 1s;
 
-.box8:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: skew(45deg,25deg);
-}
+            }
+            .box6:hover
+            {
+                transform: scale(1.2);
+                background-color: red;
+                transition: transform 1s;
 
-.box9:hover{
-     background-color: aqua;
-      border: solid;
-      width: 100px;
-    height: 100px;
-    transform: skewY(45deg);
-}
+            }
+            .box7:hover
+            {
+                transform: skew(25deg);
+                background-color: red;
+                transition: transform 1s;
+            }
+            .box8:hover
+            {
+                transform: skew(-25deg);
+                background-color: red;
+                transition: transform 1s;
+            }
+            .box9:hover
+            {
+                transform: skewX(25deg)skewY(25deg);
+                background-color: red;
+                transition: transform 1s;
+            }
         </style>
     </head>
     <body>
-        <center>
         <div class="con">
-            <div class="box1 box">1</div>
-            <div class="box2 box">2</div>
-            <div class="box3 box">3</div>
-            <div class="box4 box">4</div>
-            <div class="box5 box">5</div>
-            <div class="box6 box">6</div>
-             <div class="box7 box">7</div>
-              <div class="box8 box">8</div>
-               <div class="box9 box">9</div>
+            <div class="box1">BOX1</div>
+            <div class="box2">BOX2</div>
+            <div class="box3">BOX3</div>
+            <div class="box4">BOX4</div>
+            <div class="box5">BOX5</div>
+            <div class="box6">BOX6</div>
+            <div class="box7">BOX7</div>
+            <div class="box8">BOX8</div>
+            <div class="box9">BOX9</div>
         </div>
-        </center>
     </body>
 </html>
