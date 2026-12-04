@@ -1,0 +1,24 @@
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222222;
+  margin: 20px;
+  line-height: 1.5;
+}
+
+/* 2. ELEMENT SELECTORS */
+h1 {
+  color: #0b3c5d;
+  margin-bottom: 4px;
+}
+
+h2 {
+  color: #1d2731;
+  border-bottom: 1px solid #ccc;
+  margin-top: 18px;
+  padding-bottom: 4px;
+}
+
+ul {
+  padding-left: 20px;
+}

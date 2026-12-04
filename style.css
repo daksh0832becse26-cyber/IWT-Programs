@@ -1,0 +1,31 @@
+/* Base page settings */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333333;
+  margin: 30px;
+}
+
+/* Headings */
+h1 {
+  color: navy;
+  font-size: 28px;
+}
+
+h2 {
+  color: #1a5276;
+  font-size: 20px;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 4px;
+}
+
+/* Text and lists */
+p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+ul {
+  font-size: 15px;
+  line-height: 1.6;
+}
