@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Registration</title>
+  <style>
+
+    .left {
+      float: left;
+      width: 45%;
+    }
+    .right {
+      float: right;
+      width: 45%;
+    }
+  </style>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <hr>  
+
+  <div class="left">
+    <img src="Chitkara_Uni.jpg" alt="University Logo" width="150">  
+
+    <h3>About Online Portal</h3>
+    <p>
+      This is the student registration portal for Chitkara University.
+      Students must submit their details to enroll in their respective courses
+      and semesters.
+    </p>
+
+    <h3>Why Register?</h3>
+    <p>
+      By registering here, you can choose your preferred academic course,
+      apply for hostel room facilities, and obtain your official student university roll number.
+    </p>
+
+    <h3>Registration Instructions</h3>
+    <p>
+      Please follow these steps to complete your registration successfully:
+    </p>
+    <ul>
+      <li>Fill in your full name exactly as it is written on your matriculation certificate.</li>
+      <li>Provide a valid active email address where you will receive your login credentials.</li>
+      <li>Enter a 10-digit mobile number for receiving security OTPs and academic notifications.</li>
+      <li>Choose your preferred department stream and specify if you require campus housing.</li>
+    </ul>
+
+  </div>  
+
+  <div class="right">
+    <form action="/submit" method="post">
+      <label>Name: <input type="text" name="name" minlength="3" maxlength="20" pattern="[A-Za-z ]+" title="Letters only" required></label><br><br>
+
+      <label>Roll Number: <input type="text" name="rollno" pattern="[0-9]{10}" title="Must be a 10-digit number" placeholder="e.g., 2310990000" required></label><br><br>
+
+      <label>Email: <input type="email" name="email" required></label><br><br>
+
+      <label>Mobile No: <input type="tel" name="phone" pattern="[0-9]{10}" title="Must be a 10-digit mobile number" placeholder="10-digit number" required></label><br><br>
+
+      <label>Password: <input type="password" name="pass" minlength="8" required></label><br><br>
+
+      <label>Age: <input type="number" name="age" min="16" max="60" required></label><br><br>
+
+      Gender:
+      <label><input type="radio" name="gender" value="m" required> M</label>
+      <label><input type="radio" name="gender" value="f"> F</label><br><br>
+
+      <label>Course:
+        <select name="course" required>
+          <option value="">Choose</option>
+          <option value="cs">CS</option>
+          <option value="it">IT</option>
+        </select>
+      </label><br><br>
+
+      <label>Hostel Required:
+        <select name="hostel" required>
+          <option value="">Choose Option</option>
+          <option value="no">Day Scholar</option>
+          <option value="ac">Hosteller (AC)</option>
+          <option value="non-ac">Hosteller (Non-AC)</option>
+        </select>
+      </label><br><br>
+
+      <label>Address:<br>
+        <textarea name="addr" rows="2" cols="25" minlength="5" maxlength="50" required></textarea>
+      </label><br><br>
+
+      <label><input type="checkbox" name="agree" required> Agree to terms</label><br><br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </div>
+  
+</body>
+</html>

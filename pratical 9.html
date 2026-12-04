@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Portal</title>
+    <style>
+    .text{float:right;}
+    .img{float:right;   clear:both;}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><center>CampusConnect Portal</center></h1>
+        <p>Welcome, <strong>Daksh Jindal</strong> | ID:2610990832 | Sem 1</p>
+        <hr>
+    </header>
+
+            <h2 class="text">Latest NEWS</h2>
+            <img class="img" src="feed1.jpg"  alt="img" width="300" lenght="300">
+            <img class="img" src="feed2.jpg"  alt="img" width="300" lenght="300">
+            <img class="img" src="feed3.webp"  alt="img" width="300" lenght="300">
+
+    <nav label="Main Navigation">
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="#announcements">Alerts</a></li>
+            <li><a href="#profile">Overview</a></li>
+            <li><a href="#schedule">Courses</a></li>
+            <li><a href="#forms">Helpdesk</a></li>
+            <li><a href="#feedback">Status</a></li>
+        </ul>
+        <hr>
+    </nav>  
+
+    <main>
+
+        <section id="announcements">
+            <h2> System Alerts</h2>
+            <p><strong>Notice:</strong> Mid-semester exams are published. Library offline Sat 10PM-2AM.</p>
+            <hr>
+        </section>
+        
+        <section id="profile">
+            <h2>Academic Standing</h2>
+            <table border="1" cellpadding="5" cellspacing="0">
+                <caption>B.Tech CSE Status</caption>
+                <tr>
+                    <th >GPA</th>
+                    <th >Attendance</th>
+                    <th >Standing</th>
+                </tr>
+                <tr>
+                    <td>3.82 / 4.00</td>
+                    <td>94%</td>
+                    <td>Good Standing</td>
+                </tr>
+            </table>
+            <br>
+            <button type="button" onclick="alert('Downloading...')">Download Transcript</button>
+            <hr>
+        </section>
+
+        <section id="schedule">
+            <h2> Enrolled Courses</h2>
+            <table border="1" cellpadding="5" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th scope="col">Code</th>
+                        <th scope="col">Course Title</th>
+                        <th scope="col">Schedule</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS201</td>
+                        <td>Data Structures; Algorithms</td>
+                        <td>Mon, Wed 09:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>CS208</td>
+                        <td>Web Development Fundamentals</td>
+                        <td>Fri 02:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr>
+        </section>
+        
+        <section id="forms">
+            <h2> Support Request</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend><strong>Ticket Details</strong></legend>
+                    <p>
+                        <label for="student-email">Email:</label><br>
+                        <input type="email" id="student-email" name="student_email" required>
+                    </p>
+                    <p>
+                        <label for="request-category">Category:</label><br>
+                        <select id="request-category" name="category" required>
+                            <option value="">-- Select --</option>
+                            <option value="attendance">Attendance Correction</option>
+                            <option value="tech_support">IT Support</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="request-message">Describe Issue:</label><br>
+                        <textarea id="request-message" name="message" rows="3" cols="35" required></textarea>
+                    </p>
+            </fieldset>
+                <br>
+                <button type="submit">Submit Request</button>
+                <button type="reset">Clear</button>
+            </form>
+            <hr>
+        </section>
+
+        <section id="feedback">
+            <h2>Helpdesk Status</h2>
+            <p><strong>Ticket #4091 (Library Card):</strong> Completed. Card renewed.</p>
+            <p><strong>Ticket #4110 (Lab Access):</strong> In Progress. Awaiting HOD approval.</p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Support: <a href="mailto:support@university.edu">support@university.edu</a> | +91 8005550199</p>
+        <p><small>&copy; 2026 CampusConnect. All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration</title>
+    <style>
+        .left-box {
+            width:50%;
+            float: left;
+
+        }
+        .right-box {
+            width: 50%;
+            float: right;
+        }
+
+        .logo-img {
+            width: 300px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Registration Portal</h2>
+    <hr>
+
+    <div class="left-box">
+        <!-- You can change "Chitkara_Uni.jpg" to whatever image filename you have -->
+        <img class="logo-img" src="Chitkara_Uni.jpg" alt="University Logo">
+
+        <h3>About the Portal</h3>
+        <p>
+            Welcome to the official student registration portal.
+            This portal is used by students to register their details for the upcoming academic semester.
+        </p>
+
+        <h3>Why fill this form?</h3>
+        <p>
+            Filling out this registration form is mandatory. It helps the university management to:
+        </p>
+        <ul>
+            <li>Create your official student ID and login credentials.</li>
+            <li>Assign your elective subjects and core courses.</li>
+            <li>Setup your campus email address and hostel services.</li>
+        </ul>
+        <p>
+            Please make sure all details entered in the registration form on the right are correct
+            before clicking the Register button.
+        </p>
+    </div>
+
+    <div class="right-box">
+        <h3>Fill Your Details:</h3>
+
+        <form action="/submit" method="post">
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+
+            <label for="course">Course:</label><br>
+            <select id="course" name="course">
+                <option value="cs">Computer Science</option>
+                <option value="me">Mechanical</option>
+            </select><br><br>
+
+            <input type="checkbox" id="agree" name="agree" value="yes">
+            <label for="agree">I agree to terms</label><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+
+        </form>
+    </div>
+
+</body>
+</html>

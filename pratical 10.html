@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Student Portal - CampusConnect</title>
+    <style>
+    .text{float:right;}
+    .img{float:right;   clear:both;}
+    </style>
+</head>
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+    <hr>
+
+    <header>
+        <h1><center>CampusConnect Portal</center></h1>
+        <p>Welcome, <strong>Daksh Jindal</strong> | ID: 2610990832 | Semester 1</p>
+        <hr>
+    </header>
+
+     <h2 class="text">Latest NEWS</h2>
+            <img class="img" src="FEED 5.webp"  alt="img" width="300" lenght="300">
+            <img class="img" src="FEED 6.webp"  alt="img" width="300" lenght="300">
+            <img class="img" src="feed7.webp"  alt="img" width="300" lenght="300">
+
+    <nav aria-label="Main Navigation">
+        <h2>Navigation Menu</h2>
+        <ul>
+            <li><a href="#announcements">System Alerts</a></li>
+            <li><a href="#profile">Academic Standing</a></li>
+            <li><a href="#schedule">Enrolled Courses</a></li>
+            <li><a href="#forms">Support Request</a></li>
+            <li><a href="#feedback">Helpdesk Status</a></li>
+        </ul>
+        <hr>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="announcements" aria-labelledby="alerts-heading">
+            <h2 id="alerts-heading"> System Alerts</h2>
+            <p><strong>Notice:</strong> Mid-semester exams are published. Library offline Saturday 10:00 PM to 2:00 AM.</p>
+            <hr>
+        </section>
+
+        <section id="profile" aria-labelledby="standing-heading">
+            <h2 id="standing-heading">Academic Standing</h2>
+            <table border="1" cellpadding="5" cellspacing="0">
+                <caption>B.Tech CSE Semester 1 Performance Metric</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">GPA</th>
+                        <th scope="col">Attendance</th>
+                        <th scope="col">Standing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>3.82 / 4.00</td>
+                        <td>94%</td>
+                        <td>Good Standing</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+
+            <button type="button" aria-label="Download Transcript PDF" onclick="alert('Downloading...')">Download Transcript</button>
+            <hr>
+        </section>
+
+        <section id="schedule" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">Enrolled Courses</h2>
+            <table border="1" cellpadding="5" cellspacing="0">
+                <caption>Weekly Class Schedule Overview</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Course Code</th>
+                        <th scope="col">Course Title</th>
+                        <th scope="col">Weekly Schedule</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS201</td>
+                        <td>Data Structures &amp; Algorithms</td>
+                        <td>Monday, Wednesday 09:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>CS208</td>
+                        <td>Web Development Fundamentals</td>
+                        <td>Friday 02:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr>
+        </section>
+
+        <section id="forms" aria-labelledby="support-heading">
+            <h2 id="support-heading">Support Request</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend><strong>Ticket Details</strong></legend>
+                    <p>
+                        <!-- Programmatically linked label to input -->
+                        <label for="student-email">Email Address <span aria-hidden="true">*</span> (Required):</label><br>
+                        <input type="email" id="student-email" name="student_email" required aria-required="true">
+                    </p>
+                    <p>
+                        <!-- Explicit select binding -->
+                        <label for="request-category">Category <span aria-hidden="true">*</span> (Required):</label><br>
+                        <select id="request-category" name="category" required aria-required="true">
+                            <option value="">-- Select Category --</option>
+                            <option value="attendance">Attendance Correction</option>
+                            <option value="tech_support">IT Support</option>
+                        </select>
+                    </p>
+                    <p>
+                        <!-- Structured textarea description helper -->
+                        <label for="request-message">Describe Your Issue <span aria-hidden="true">*</span> (Required):</label><br>
+                        <textarea id="request-message" name="message" rows="3" cols="35" required aria-required="true" aria-describedby="textarea-help"></textarea>
+                        <br>
+                        <small id="textarea-help">Include error codes, dates, or relevant ticket details.</small>
+                    </p>
+                </fieldset>
+                <br>
+                <button type="submit">Submit Request</button>
+                <button type="reset">Clear Form</button>
+            </form>
+            <hr>
+        </section>
+
+        <section id="feedback" aria-labelledby="helpdesk-heading">
+            <h2 id="helpdesk-heading">Helpdesk Status</h2>
+            <!-- aria-live keeps screen readers updated on support progress asynchronously -->
+            <div aria-live="polite">
+                <p><strong>Ticket #4091 (Library Card):</strong> <span style="color: green;">Completed</span>. Card renewed.</p>
+                <p><strong>Ticket #4110 (Lab Access):</strong> <span style="color: darkorange;">In Progress</span>. Awaiting Head of Department approval.</p>
+            </div>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer role="contentinfo">
+        <p>Support: <a href="mailto:support@university.edu" aria-label="Send email to support@university.edu">support@university.edu</a> | Phone: <a href="tel:+918005550199" aria-label="Call Support at +91 8005550199">+91 8005550199</a></p>
+        <p><small>&copy; 2026 CampusConnect. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
